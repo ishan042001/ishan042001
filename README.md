@@ -1,150 +1,93 @@
-<h1 align="center">Hi there, I'm Ishan! 👋</h1>
+# Hey there! 👋 I'm Ishan Mishra
 
-<p align="center">
-  <b>Software Developer | C++ | Data Structures & Algorithms | Backend Development</b>
-</p>
+### Aspiring Software Engineer | DSA Enthusiast | Problem Solver
 
-<p align="center">
-  <a href="https://github.com/ishan042001">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/Beast005/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Passionate+about+Problem+Solving;Building+Projects+and+Learning+Every+Day;Exploring+Data+Structures+%26+Algorithms;Aspiring+Software+Engineer](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Passionate+about+Problem+Solving;Building+Projects+and+Learning+Every+Day;Exploring+Data+Structures+%26+Algorithms;Aspiring+Software+Engineer)" />
+\</p>
 
----
-
-## 🚀 About Me
-
-- 💻 Passionate about **Software Development and Problem Solving**
-- 🧠 Focused on **Data Structures & Algorithms using C++**
-- 🌱 Currently strengthening my skills in **Backend Development and System Design**
-- ⚙️ Interested in building efficient, scalable and maintainable applications
-- 🧩 Regularly practicing algorithmic problems and improving problem-solving skills
-- 🎯 Preparing for **Software Development / SDE opportunities**
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Focus-Software%20Engineering-1F6FEB?style=for-the-badge](https://img.shields.io/badge/Focus-Software%20Engineering-1F6FEB?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Passion-Problem%20Solving-238636?style=for-the-badge](https://img.shields.io/badge/Passion-Problem%20Solving-238636?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Currently-Learning-8957E5?style=for-the-badge](https://img.shields.io/badge/Currently-Learning-8957E5?style=for-the-badge)" />
+\</p>
 
 ---
 
-## 🛠️ Technologies & Tools
+## 👨‍💻 About Me
 
-### 💻 Programming Languages
+I'm an engineering student passionate about software development, competitive programming and solving challenging problems.
 
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-### 🌐 Web & Backend
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-</p>
-
-### 🗄️ Database
-
-<p>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-</p>
-
-### 🔧 Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+- 🎓 Currently pursuing my engineering degree.
+- 💻 Practicing Data Structures and Algorithms.
+- 🚀 Strengthening my problem-solving and programming skills.
+- 🧠 Interested in Backend Development and System Design.
+- 🎯 Working towards becoming a skilled Software Development Engineer.
+- 📚 Believe in continuous learning and consistent improvement.
 
 ---
 
-## 🧠 Data Structures & Algorithms
+## 💻 Languages & Technologies
 
-I am actively strengthening my problem-solving skills through consistent DSA practice in C++.
+### Programming Languages
 
-### Areas I Practice
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,java,python,js&theme=dark](https://skillicons.dev/icons?i=cpp,java,python,js\&theme=dark)" />
+\</p>
 
-- 📦 Arrays & Strings
-- 🔗 Linked Lists
-- 📚 Stacks & Queues
-- 🌳 Binary Trees & Binary Search Trees
-- 🏔️ Heaps & Priority Queues
-- 🔍 Binary Search
-- 🪟 Sliding Window & Two Pointers
-- #️⃣ Hashing
-- 🗺️ Graph Algorithms
-- ⚡ Greedy Algorithms
-- 🔄 Recursion & Backtracking
-- 🧮 Dynamic Programming
+### Tools & Technologies
 
-### 🟠 LeetCode
-
-<p align="center">
-  <a href="https://leetcode.com/u/Beast005/">
-    <img src="https://img.shields.io/badge/LeetCode-Beast005-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-</p>
-
-> Solving algorithmic problems to improve my ability to design efficient and optimized solutions.
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,mysql\&theme=dark)" />
+\</p>
 
 ---
 
-## 🚀 Featured Projects
+## 📊 GitHub Statistics
 
-### 📸 SmartAttendanceTaker
-
-**Face Recognition Based Attendance Management System**
-
-An attendance management application built to automate the traditional manual attendance process using **face recognition**.
-
-#### ✨ Key Features
-
-- 👤 Add, modify and delete student profiles
-- 📷 Face recognition based attendance scanning
-- ✅ Track present students and their in-time
-- ❌ Maintain a list of absent students
-- 📜 View attendance history
-- 📧 Send email notifications to parents of absent students
-- 🔄 Reset the attendance system
-
-#### 🛠️ Tech Stack
-
-`Python` `Django` `HTML` `CSS` `JavaScript` `SQLite` `Face Recognition`
-
-<p>
-  <a href="https://github.com/ishan042001/SmartAttendanceTaker">
-    <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ishanmishra04&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=ishanmishra04\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ishanmishra04&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ishanmishra04\&layout=compact\&theme=github_dark\&hide_border=true)" />
+\</p>
 
 ---
 
-### 🐾 HomeToHomeless
+## 🔥 Contribution Streak
 
-**Pet Adoption Platform**
-
-A web application designed to make pet adoption easier by allowing users to list pets that need adoption and helping interested users connect with pet owners.
-
-#### ✨ Key Features
-
-- 🐶 List pets available for adoption
-- 🏠 Browse pets looking for a new home
-- 📋 View pet information
-- 📩 Contact owners regarding adoption
-- 🌐 Web-based user interface
-
-#### 🛠️ Tech Stack
-
-`Handlebars` `JavaScript` `CSS`
-
-<p>
-  <a href="https://github.com/ishan042001/HomeToHomeless">
-    <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=ishanmishra04&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=ishanmishra04\&theme=github-dark-blue\&hide_border=true)" />
+\</p>
 
 ---
 
+## 🧩 LeetCode Profile
 
+\<p align="center">
+&#x20; \<a href="[https://leetcode.com/u/Beast005/](https://leetcode.com/u/Beast005/)">
+&#x20;   \<img src="[https://leetcard.jacoblin.cool/Beast005?theme=dark&font=Fira%20Code&ext=heatmap](https://leetcard.jacoblin.cool/Beast005?theme=dark\&font=Fira%20Code\&ext=heatmap)" alt="LeetCode Stats" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://leetcode.com/u/Beast005/](https://leetcode.com/u/Beast005/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
+&#x20; \</a>
+\</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/ishan-mishra-56150234a/](https://www.linkedin.com/in/ishan-mishra-56150234a/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/Beast005/](https://leetcode.com/u/Beast005/)">     \<img src="[https://img.shields.io/badge/LeetCode-Beast005-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Beast005-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a>   \<a href="[https://github.com/ishanmishra04](https://github.com/ishanmishra04)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:161B22,100:1F6FEB\&height=120\&section=footer)" />
+\</p>
+
+\<p align="center">
+&#x20; \*\*Thanks for visiting my profile!\*\*
+&#x20; \<br/>
+&#x20; ⭐ Keep Learning | Keep Building | Keep Growing ⭐
+\</p>
