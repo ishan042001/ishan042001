@@ -56,24 +56,71 @@ I'm an engineering student who enjoys turning problems into clean, working softw
 
 ## 🚀 Featured Projects
 
-### 🔥 [Faang Forge](https://github.com/ishan042001/Faang_Forge)
-An algorithmic interview prep platform with a custom discrete-interval spaced repetition engine and automated GraphQL ETL pipelines.
-- Spaced repetition for effective revision
-- DSA pattern recognition and curated problem sheets
-- LeetCode problem tracking and progress analytics
-- Company-specific practice, plus LLD and CS fundamentals
+### 🚀 [FAANG Forge – Premium Interview Prep Platform](https://github.com/ishan042001/Faang_Forge)
 
-`MongoDB` `Express.js` `React` `Node.js` `Tailwind CSS` `JWT`
+A full-stack DSA interview preparation platform designed to help developers master coding interviews through intelligent spaced repetition, automated problem categorization, and structured Low-Level Design (LLD) learning. FAANG Forge combines personalized revision scheduling, company-specific coding practice, and performance analytics to create a comprehensive interview preparation experience.
 
-### 📸 [SmartAttendanceTaker](https://github.com/ishan042001/SmartAttendanceTaker)
-A face-recognition-based system that automates attendance tracking and stores records digitally.
+**Key Features:**
+- 🧠 **Intelligent Spaced Repetition:** Custom revision scheduling based on the Ebbinghaus Forgetting Curve to improve long-term retention.
+- 🎯 **DSA Pattern Recognition:** Automatically categorizes coding problems into 14+ common algorithmic patterns.
+- 🏢 **Company-Specific Practice:** Access to 2,892+ coding problems from 20+ FAANG and top-tier companies.
+- 📚 **Low-Level Design Learning:** Structured LLD concepts and real-world design case studies.
+- 📊 **Smart Analytics:** Visual insights into revision progress and interview preparation.
+- 🔗 **LeetCode Integration:** Automated problem data retrieval using the LeetCode GraphQL API.
 
-`Python` `OpenCV` `Django` `SQLite`
+**Tech Stack:** MERN Stack | MongoDB | Express.js | React.js | Node.js | GraphQL | JavaScript
 
-### 🐾 [HomeToHomeless](https://github.com/ishan042001/HomeToHomeless)
-A pet adoption platform that connects animals in need of a home with potential adopters.
+**🔗 [GitHub Repository](https://github.com/ishan042001/Faang_Forge) 
 
-`JavaScript` `Node.js` `Express.js` `MongoDB` `Handlebars`
+### 🤖 [MockMate AI – Voice-First Interview Prep Platform](https://github.com/ishan042001/MockMate_018)
+
+An AI-powered, voice-first interview preparation platform that simulates real-world technical interviews through natural, real-time conversations. MockMate AI enables developers to practice interviews with an intelligent AI interviewer that dynamically adapts questions, evaluates responses, and provides an interactive interview experience.
+
+**Key Features:**
+- 🎙️ **Real-Time Voice Interviews:** Natural voice-based conversations powered by VAPI and WebSocket communication.
+- 🧠 **Adaptive AI Interviewer:** Dynamically adjusts questions and follow-ups based on candidate responses.
+- 🎯 **Multiple Interview Modes:** Supports Behavioral, Technical, and System Design interviews.
+- 📊 **Performance Tracking:** Maintains interview history and user progress through session persistence.
+- 🔐 **Secure Authentication:** User authentication with NextAuth.js and OAuth provider support.
+- 🎨 **Modern UI/UX:** Premium glassmorphic interface with Framer Motion animations and real-time audio visualization.
+
+**Tech Stack:** Next.js 14 | TypeScript | MongoDB | VAPI | WebSockets | NextAuth.js | Tailwind CSS | Framer Motion
+
+**🔗 [GitHub Repository](https://github.com/ishan042001/MockMate_018) 
+
+
+### 📸 [SmartAttendanceTaker – Automated Attendance System](https://github.com/ishan042001/SmartAttendanceTaker)
+
+A Python and Django-based automated attendance management system that leverages facial recognition technology to identify students and record their attendance. The platform simplifies traditional manual attendance tracking while providing administrators with attendance records, student management, and automated email notifications to parents of absent students.
+
+**Key Features:**
+- 👤 **Face Recognition:** Automatically identifies students and marks their attendance using facial recognition.
+- 📝 **Student Profile Management:** Add, view, update, and delete student profiles.
+- ⏱️ **Automated Attendance Tracking:** Records present students along with their entry times.
+- 📋 **Absence Monitoring:** Generates lists of absent students for easy monitoring.
+- 📧 **Email Notifications:** Sends automated emails to parents of students marked absent.
+- 📊 **Attendance History:** Maintains attendance records for reviewing previous sessions.
+- ⚙️ **Admin Controls:** Provides administrative functionality to manage and reset the attendance system.
+
+**Tech Stack:** Python | Django | SQLite | HTML | CSS | JavaScript | dlib | face_recognition
+
+**🔗 [GitHub Repository](https://github.com/ishan042001/SmartAttendanceTaker)
+
+
+### 🏠 [HomeToHomeless – Pet Adoption Platform](https://github.com/ishan042001/HomeToHomeless)
+
+A web-based pet adoption platform designed to connect pets in need of a home with potential adopters. HomeToHomeless allows pet owners who can no longer care for their pets to list them for adoption, while helping interested individuals explore available pets and connect directly with their owners to provide them with a new home.
+
+**Key Features:**
+- 🐶 **Pet Listings:** Browse different pets available for adoption.
+- 🏡 **Pet Adoption:** Helps connect potential adopters with pets looking for a new home.
+- 📝 **Pet Registration:** Allows owners to list their pets for adoption when they can no longer support them.
+- 🤝 **Owner Communication:** Enables interested adopters to contact pet owners regarding adoption.
+- ❤️ **Social Impact:** Promotes responsible pet adoption and helps animals find loving homes.
+
+**Tech Stack:** Web Development | JavaScript | HTML | CSS | Node.js ecosystem
+
+**🔗 [GitHub Repository](https://github.com/ishan042001/HomeToHomeless)
 
 ---
 
