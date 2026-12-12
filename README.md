@@ -57,6 +57,40 @@ I'm an engineering student passionate about software development, competitive pr
 
 ---
 
+## 🚀 Featured Projects
+
+### 1. FAANG Forge – Premium Interview Preparation Platform
+A full-stack DSA and interview preparation platform featuring:
+- Spaced repetition system for effective revision.
+- DSA pattern recognition and curated problem sheets.
+- LeetCode problem tracking and progress analytics.
+- Company-specific coding practice.
+- Low-Level Design (LLD) and Computer Science fundamentals.
+
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js, Tailwind CSS, JWT
+
+
+---
+
+### 2. SmartAttendanceTaker
+A face-recognition-based attendance management system designed to automate attendance tracking.
+
+- Face recognition for automated attendance.
+- Digital attendance record management.
+- Database integration for storing attendance data.
+
+**Tech Stack:** Python, OpenCV, Django, SQLite
+
+---
+
+### 3. HomeToHomeless
+A pet adoption platform designed to connect animals in need of homes with potential adopters.
+
+- Platform for browsing pets available for adoption.
+- User-friendly interface for exploring adoption listings.
+- Backend integration for managing application data.
+
+**Tech Stack:** JavaScript, Node.js, Express.js, MongoDB, Handlebars
 ## 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishan-mishra-56150234a/)
