@@ -37,10 +37,17 @@ I'm an engineering student passionate about software development, competitive pr
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ishanmishra04&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ishanmishra04&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ishanmishra04&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ishanmishra04&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
 
+## 🔥 Commit Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ishanmishra04&theme=github-dark&hide_border=true)
+
+## 📈 Commit Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ishanmishra04&theme=github-compact&hide_border=true)
 ---
 
 ## 🔥 Contribution Streak
