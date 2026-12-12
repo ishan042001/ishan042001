@@ -51,10 +51,10 @@ I'm an engineering student passionate about software development, competitive pr
 
 ## 🧩 LeetCode Profile
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Beast005?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/Beast005/)
-
-
 [![LeetCode Stats](https://leetcard.jacoblin.cool/Beast005?theme=dark&font=Fira%20Code&ext=heatmap&cache=0)](https://leetcode.com/u/Beast005/)
+
+
+
 
 ---
 
