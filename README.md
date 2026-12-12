@@ -37,7 +37,7 @@ I'm an engineering student passionate about software development, competitive pr
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ishanmishra04&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ishanmishra04&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ishanmishra04&layout=compact&theme=github_dark&hide_border=true)
 
@@ -53,7 +53,8 @@ I'm an engineering student passionate about software development, competitive pr
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/Beast005?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/Beast005/)
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Beast005/)
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Beast005?theme=dark&font=Fira%20Code&ext=heatmap&cache=0)](https://leetcode.com/u/Beast005/)
 
 ---
 
