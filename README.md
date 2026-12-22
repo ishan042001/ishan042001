@@ -145,7 +145,7 @@ A web-based pet adoption platform designed to connect pets in need of a home wit
 
 <p align="center">
   <a href="https://leetcode.com/u/Beast005/">
-    <img src="https://leetcard.jacoblin.cool/Beast005?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/Beast005?theme=dark&font=Fira%20Code&ext=heatmap&cache=0" alt="LeetCode Heatmap" />
   </a>
 </p>
 
